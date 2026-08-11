@@ -6,7 +6,7 @@ Notebook para el punto extra "Uso de modelos de IA" del proyecto final.
 Sube esta carpeta a un repositorio de GitHub (con `analisis_ia_correos_solobueno.ipynb`, `data/correos_solobueno.json` y `requirements.txt`) y abre:
 
 ```
-https://mybinder.org/v2/gh/<usuario>/<repo>/main
+https://mybinder.org/v2/gh/Stephen2330/proy-final-topicos-esp/HEAD
 ```
 
 ## Contenido
