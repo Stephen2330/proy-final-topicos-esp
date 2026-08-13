@@ -4,7 +4,7 @@ Notebook para el punto extra "Uso de modelos de IA" del proyecto final.
 
 ## Ejecutar en MyBinder
 ```
-https://mybinder.org/v2/gh/Stephen2330/proy-final-topicos-esp/HEAD
+[https://mybinder.org/v2/gh/Stephen2330/proy-final-topicos-esp/HEAD](https://hub.2i2c.mybinder.org/user/stephen2330-pro-nal-topicos-esp-oovm6oms/lab)
 ```
 
 ## Contenido
